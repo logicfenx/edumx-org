@@ -1,0 +1,19 @@
+{
+    "name": "@logicfenx/edumx-org",
+    "version": "1.0.0",
+    "description": "Paquete NPM correspondiente a edumx-org",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/logicfenx/edumx-org.git"
+    },
+    "author": "Logicfenx",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://bitcu.co/edumx-org/"
+    },
+    "homepage": "https://bitcu.co/edumx-org/"
+}
